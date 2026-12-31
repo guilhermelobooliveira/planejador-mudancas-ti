@@ -1,0 +1,19 @@
+{
+  "change_id": "CHG-DEMO-001",
+  "title": "Atualização fictícia de configuração em ambiente de demonstração",
+  "planned_start": "2026-02-10T22:00:00-03:00",
+  "planned_end": "2026-02-10T23:00:00-03:00",
+  "impact": "medio",
+  "complexity": 3,
+  "blast_radius": "equipe",
+  "rollback_documented": true,
+  "monitoring_ready": true,
+  "tested": true,
+  "prerequisites": [
+    {"name": "responsavel", "done": true},
+    {"name": "aprovacao", "done": true},
+    {"name": "plano_de_teste", "done": true},
+    {"name": "plano_de_retorno", "done": true},
+    {"name": "backup_validado", "done": false}
+  ]
+}
